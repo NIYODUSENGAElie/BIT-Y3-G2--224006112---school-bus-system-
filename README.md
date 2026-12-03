@@ -129,4 +129,4 @@ Run the tests in a browser with Apache and MySQL running. A successful PHP synta
 
 ## 9. Course alignment
 
-See `docs/SPMS_DAY1_TO_DAY10_MAPPING.md` for a day-by-day mapping between the supplied SPMS Web Programming materials and this School Bus application. See `docs/ARCHITECTURE.md`, `docs/ERD.md` and `docs/SECURITY.md` for technical detail.
+See `DAY1_TO_DAY10_MAPPING.md`this School Bus application. See `docs/ARCHITECTURE.md`, `docs/ERD.md` and `docs/SECURITY.md` for technical detail.
