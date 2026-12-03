@@ -1,0 +1,523 @@
+
+/* ============================================================
+   1. GLOBAL STYLES
+   ============================================================ */
+
+:root {
+    --primary: #111827;
+    --accent: #2563eb;
+    --navy: #16324f;
+    --green: #16a085;
+    --paper: #f9fafb;
+    --surface: #ffffff;
+    --ink: #111827;
+    --line: #e5e7eb;
+    --text-muted: #6b7280;
+}
+
+body {
+    background: linear-gradient(
+        135deg,
+        #f0f6ff,
+        #d5e1df,
+        #737b87
+    );
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.card {
+    border: 0;
+}
+
+.navbar-brand {
+    letter-spacing: 0.3px;
+}
+
+
+/* ============================================================
+   2. SEAT GRID STYLES
+   ============================================================ */
+
+.seat-grid {
+    display: inline-block;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 0.5rem;
+    border: 1px dashed #ced4da;
+}
+
+.seat-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.seat-row:last-child {
+    margin-bottom: 0;
+}
+
+.seat-aisle {
+    width: 1.5rem;
+    display: inline-block;
+}
+
+.seat-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.4rem;
+    border: 1px solid #adb5bd;
+    font-weight: 600;
+    background: #fff;
+    transition: 0.15s;
+}
+
+.seat-btn.free:hover {
+    background: #d1e7dd;
+    border-color: #198754;
+}
+
+.seat-btn.taken {
+    background: #dee2e6;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+.seat-btn.selected {
+    background: #0d6efd;
+    color: #fff;
+    border-color: #0d6efd;
+}
+
+
+/* ============================================================
+   3. HEADER STYLES
+   ============================================================ */
+
+.site-header-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background: var(--navy);
+    color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.site-header-box a {
+    color: inherit;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.site-header-box a:hover {
+    color: var(--green);
+}
+
+.site-header-box .brand {
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.03em;
+}
+
+
+/* ============================================================
+   4. SIDEBAR STYLES
+   ============================================================ */
+
+.sidebar-menu {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.sidebar-menu a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+    font-weight: 600;
+}
+
+.sidebar-menu a:last-child {
+    border-bottom: none;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: var(--paper);
+    color: var(--green);
+    border-left: 4px solid var(--green);
+}
+
+
+/* ============================================================
+   5. LANDING PAGE
+   ============================================================ */
+
+.landing-page {
+    max-width: 1200px;
+    width: 92%;
+    margin: 0 auto;
+}
+
+
+/* HERO SECTION */
+
+.landing-hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+    padding: 85px 20px;
+    min-height: 430px;
+}
+
+.hero-label {
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: var(--primary);
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+    color: var(--accent);
+}
+
+.hero-description {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.hero-btn-primary {
+    background: var(--navy);
+    color: #fff;
+}
+
+.hero-btn-primary:hover {
+    background: var(--accent);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.hero-btn-outline {
+    border: 1px solid var(--navy);
+    color: var(--navy);
+    background: #fff;
+}
+
+.hero-btn-outline:hover {
+    background: #eff6ff;
+}
+
+.hero-note {
+    color: #9ca3af;
+    font-size: 0.85rem;
+    margin-top: 22px;
+}
+
+
+/* ============================================================
+   6. WATCH DEMO CARD
+   ============================================================ */
+
+.demo-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.demo-screen {
+    min-height: 300px;
+    background: linear-gradient(145deg, #16324f, #2563eb);
+    border-radius: 18px;
+    padding: 25px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(22, 50, 79, 0.15);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.demo-card:hover .demo-screen {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(22, 50, 79, 0.22);
+}
+
+.demo-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 35px;
+}
+
+.demo-status {
+    color: #bfdbfe;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+}
+
+.demo-icon {
+    width: 75px;
+    height: 75px;
+    background: #fff;
+    color: var(--accent);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.7rem;
+    margin-bottom: 18px;
+}
+
+.demo-screen h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.demo-screen p {
+    color: #dbeafe;
+    font-size: 0.95rem;
+}
+
+.demo-link {
+    margin-top: 15px;
+    color: #fff;
+    font-weight: 700;
+}
+
+
+/* ============================================================
+   7. BOTTOM NAVY BANNER
+   ============================================================ */
+
+.landing-banner {
+    background: var(--navy);
+    color: #fff;
+    padding: 30px 35px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin: 20px 0 45px;
+}
+
+.banner-small {
+    color: #93c5fd;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.landing-banner h2 {
+    font-size: 1.45rem;
+    margin-bottom: 8px;
+}
+
+.landing-banner p:last-child {
+    color: #d1d5db;
+    margin-bottom: 0;
+}
+
+.banner-btn {
+    display: inline-block;
+    white-space: nowrap;
+    background: #6ee7b7;
+    color: var(--navy);
+    padding: 13px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.banner-btn:hover {
+    background: #a7f3d0;
+    color: var(--navy);
+}
+
+
+/* ============================================================
+   8. DEMO SECTION
+   ============================================================ */
+
+.demo-section {
+    padding: 45px 20px;
+    text-align: center;
+    background: var(--paper);
+    border-radius: 12px;
+    margin-bottom: 40px;
+}
+
+.demo-section h2 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.demo-section p {
+    color: var(--text-muted);
+}
+
+
+/* ============================================================
+   9. PROFESSIONAL TABLE STYLES
+   ============================================================ */
+
+.table-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.table-header {
+    padding: 20px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+}
+
+.table-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.professional-table {
+    width: 100%;
+    margin-bottom: 0;
+    border-collapse: collapse;
+}
+
+.professional-table thead th {
+    background-color: var(--navy);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 16px 20px;
+    border: none;
+    text-align: left;
+}
+
+.professional-table tbody td {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--line);
+    color: var(--primary);
+    font-size: 0.95rem;
+    background-color: #fff;
+    vertical-align: middle;
+}
+
+.professional-table tbody tr:hover td {
+    background-color: var(--paper);
+}
+
+.professional-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ROUTE BADGE */
+
+.badge-route {
+    background: #eff6ff;
+    color: #071c22;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+
+/* ============================================================
+   10. RESPONSIVE DESIGN
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .landing-hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 50px 10px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .demo-screen {
+        min-height: 260px;
+    }
+
+    .landing-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .site-header-box {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .professional-table {
+        min-width: 650px;
+    }
+
+}

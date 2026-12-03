@@ -1,0 +1,5 @@
+[02-Dec-2026 22:20:27 Africa/Kigali] [APP] SQLSTATE[HY093]: Invalid parameter number
+#0 C:\xampp\htdocs\school-bus-system\app\models\Route.php(72): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\school-bus-system\app\controllers\RouteController.php(90): Route::isInUse(2)
+#2 C:\xampp\htdocs\school-bus-system\public\index.php(72): RouteController->destroy(2)
+#3 {main}
