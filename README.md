@@ -2,7 +2,7 @@
 
 **Programme:** Business Information Technology (BIT)  
 **Institution:** University of Rwanda  
-**Course alignment:** SPMS Web Programming, Day 1–Day 10  
+**Course alignment:** Web Programming, Day 1–Day 10  
 **Backend:** PHP 8.1+ / PDO  
 **Database:** MySQL 8+ or MariaDB 10.4+  
 **Frontend:** HTML5, CSS3, Bootstrap 5, Vanilla JavaScript  
